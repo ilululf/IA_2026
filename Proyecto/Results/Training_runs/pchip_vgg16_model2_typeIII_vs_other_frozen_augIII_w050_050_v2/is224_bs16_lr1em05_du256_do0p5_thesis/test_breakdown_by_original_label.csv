@@ -1,0 +1,4 @@
+original_label,support,predicted_OTHER_TYPES,predicted_TYPE_III,accuracy_binary
+II,69,58,11,0.8405797101449275
+III,69,47,22,0.3188405797101449
+IV,68,64,4,0.9411764705882353

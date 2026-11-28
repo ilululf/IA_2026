@@ -1,0 +1,53 @@
+{
+  "task": "TYPE_II_vs_TYPE_IV",
+  "positive_class": "TYPE_IV",
+  "dataset_variant": "original_dataset_filtered_to_II_IV",
+  "dataset_root": "/home/igonzalez/ecallisto/dataset_images_656_top6_pchip_gapfill_meanfreq_positive_50_870",
+  "runs_root": "/home/igonzalez/ecallisto/ecallisto-srb-ai/training_runs",
+  "experiment_name": "pchip_vgg16_model3_typeII_vs_typeIV_original_frozen_w045_055_v2",
+  "mask_column": "mask_path",
+  "image_sizes": [
+    224
+  ],
+  "batch_sizes": [
+    8,
+    16
+  ],
+  "learning_rates": [
+    1e-05,
+    1e-06
+  ],
+  "dense_units": [
+    128,
+    256
+  ],
+  "dropouts": [
+    0.5
+  ],
+  "head_type": "thesis",
+  "threshold": 0.5,
+  "epochs": 150,
+  "patience": 15,
+  "val_size": 0.15,
+  "test_size": 0.15,
+  "steps_multiplier": 1.0,
+  "class_sample_weights_TYPE_II_TYPE_IV": [
+    0.45,
+    0.55
+  ],
+  "augment_TYPE_II": false,
+  "augment_TYPE_IV": false,
+  "gaussian_noise_std": 3.0,
+  "brightness_delta": 8.0,
+  "contrast_low": 0.9,
+  "contrast_high": 1.1,
+  "translation_width_factor": 0.1,
+  "train_base": false,
+  "unfreeze_from_block": "none",
+  "seed": 7,
+  "mixed_precision": true,
+  "n_total": 1054,
+  "n_train": 737,
+  "n_val": 158,
+  "n_test": 159
+}

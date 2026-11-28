@@ -1,0 +1,13 @@
+{
+  "dataset_root": "/home/igonzalez/ecallisto/dataset_images_656_top6_pchip_gapfill_meanfreq_positive_50_870",
+  "input_csv": null,
+  "model1": "/home/igonzalez/ecallisto/ecallisto-srb-ai/training_runs/pchip_vgg16_model1_srb_vs_no_srb_stage2_block5_w060_040_lr1em07_v5/best_model.keras",
+  "model2": "/home/igonzalez/ecallisto/ecallisto-srb-ai/training_runs/pchip_vgg16_model2_v3_typeIII_vs_other_II060_IV040_frozen/is224_bs16_lr1em05_du256_do0p5_thesis/best_model.keras",
+  "model3": "/home/igonzalez/ecallisto/ecallisto-srb-ai/training_runs/pchip_vgg16_model3_typeII_vs_typeIV_original_frozen_v1/is224_bs16_lr1em05_du256_do0p5_thesis/best_model.keras",
+  "threshold_m1": 0.42,
+  "threshold_m2": 0.5,
+  "threshold_m3": 0.48,
+  "image_size": 224,
+  "batch_size": 16,
+  "output_dir": "/home/igonzalez/ecallisto/ecallisto-srb-ai/training_runs/cascade_full_m1_m2_m3_v1"
+}

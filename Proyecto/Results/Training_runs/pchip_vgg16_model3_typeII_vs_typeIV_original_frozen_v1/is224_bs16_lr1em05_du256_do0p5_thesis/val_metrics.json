@@ -1,0 +1,22 @@
+{
+  "threshold": 0.5,
+  "accuracy": 0.8037974683544303,
+  "balanced_accuracy": 0.7990196078431373,
+  "macro_f1": 0.7995498260691631,
+  "weighted_f1": 0.8036127882550709,
+  "roc_auc": 0.8583333333333334,
+  "precision_TYPE_II": 0.8241758241758241,
+  "precision_TYPE_IV": 0.7761194029850746,
+  "recall_TYPE_II": 0.8333333333333334,
+  "recall_TYPE_IV": 0.7647058823529411,
+  "f1_TYPE_II": 0.8287292817679558,
+  "f1_TYPE_IV": 0.7703703703703704,
+  "support_TYPE_II": 90,
+  "support_TYPE_IV": 68,
+  "tn": 75,
+  "fp": 15,
+  "fn": 16,
+  "tp": 52,
+  "fnr_TYPE_IV": 0.23529411764705882,
+  "fpr_TYPE_IV": 0.16666666666666666
+}

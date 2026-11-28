@@ -1,0 +1,61 @@
+{
+  "stage": 2,
+  "task": "TYPE_III_vs_OTHER_TYPES",
+  "source_stage1_model": "/home/igonzalez/ecallisto/ecallisto-srb-ai/training_runs/pchip_vgg16_model2_v2_typeIII_vs_other_balanced_station_frozen/is224_bs16_lr1em05_du256_do0p5_thesis/best_model.keras",
+  "dataset_root": "/home/igonzalez/ecallisto/dataset_images_balanced_model_2_typeIII_vs_other",
+  "run_dir": "/home/igonzalez/ecallisto/ecallisto-srb-ai/training_runs/pchip_vgg16_model2_v2_typeIII_vs_other_stage2_block5_lr1em07",
+  "image_size": 224,
+  "batch_size": 16,
+  "learning_rate_initial": 1e-07,
+  "fine_tuned_blocks": [
+    "block5"
+  ],
+  "frozen_blocks": [
+    "block1",
+    "block2",
+    "block3",
+    "block4"
+  ],
+  "class_sample_weights_OTHER_TYPES_TYPE_III": [
+    0.5,
+    0.5
+  ],
+  "other_subtype_weights_II_IV": [
+    0.5,
+    0.5
+  ],
+  "augment_OTHER_TYPES": false,
+  "augment_TYPE_III": false,
+  "threshold": 0.5,
+  "epochs_run": 13,
+  "steps_per_epoch": 93,
+  "train_seconds": 89.80026633664966,
+  "best_val_macro_f1_history": 0.7054521475886462,
+  "val_accuracy": 0.7066246056782335,
+  "val_balanced_accuracy": 0.7068306663482207,
+  "val_macro_f1": 0.7054521475886462,
+  "val_roc_auc": 0.7356102221160736,
+  "val_precision_OTHER_TYPES": 0.7391304347826086,
+  "val_recall_OTHER_TYPES": 0.6415094339622641,
+  "val_f1_OTHER_TYPES": 0.6868686868686869,
+  "val_precision_TYPE_III": 0.6815642458100558,
+  "val_recall_TYPE_III": 0.7721518987341772,
+  "val_f1_TYPE_III": 0.7240356083086054,
+  "val_fnr_TYPE_III": 0.22784810126582278,
+  "val_fpr_TYPE_III": 0.3584905660377358,
+  "test_accuracy": 0.6782334384858044,
+  "test_balanced_accuracy": 0.6780710134543428,
+  "test_macro_f1": 0.6773053892215569,
+  "test_roc_auc": 0.7393519624233739,
+  "test_precision_OTHER_TYPES": 0.6971830985915493,
+  "test_recall_OTHER_TYPES": 0.6265822784810127,
+  "test_f1_OTHER_TYPES": 0.66,
+  "test_precision_TYPE_III": 0.6628571428571428,
+  "test_recall_TYPE_III": 0.7295597484276729,
+  "test_f1_TYPE_III": 0.6946107784431138,
+  "test_fnr_TYPE_III": 0.27044025157232704,
+  "test_fpr_TYPE_III": 0.37341772151898733,
+  "best_model_path": "/home/igonzalez/ecallisto/ecallisto-srb-ai/training_runs/pchip_vgg16_model2_v2_typeIII_vs_other_stage2_block5_lr1em07/best_model.keras",
+  "last_model_path": "/home/igonzalez/ecallisto/ecallisto-srb-ai/training_runs/pchip_vgg16_model2_v2_typeIII_vs_other_stage2_block5_lr1em07/last_model.keras",
+  "test_breakdown_by_original_label_csv": "/home/igonzalez/ecallisto/ecallisto-srb-ai/training_runs/pchip_vgg16_model2_v2_typeIII_vs_other_stage2_block5_lr1em07/test_breakdown_by_original_label.csv"
+}
